@@ -1,8 +1,156 @@
 {
     "entity": {
+        "binary_sensor": {
+            "defrost_defog_status": {
+                "default": "mdi:car-defrost-front"
+            },
+            "seat_front_left_heat": {
+                "default": "mdi:car-seat-heater"
+            },
+            "seat_front_left_vent": {
+                "default": "mdi:car-seat-cooler"
+            },
+            "seat_front_right_heat": {
+                "default": "mdi:car-seat-heater"
+            },
+            "seat_front_right_vent": {
+                "default": "mdi:car-seat-cooler"
+            },
+            "seat_rear_left_heat": {
+                "default": "mdi:car-seat-heater"
+            },
+            "seat_rear_right_heat": {
+                "default": "mdi:car-seat-heater"
+            },
+            "steering_wheel_heat": {
+                "default": "mdi:steering"
+            },
+            "wiper_fluid_state": {
+                "default": "mdi:wiper-wash"
+            },
+            "car_wash_mode": {
+                "default": "mdi:car-wash"
+            },
+            "seat_third_row_left_heat": {
+                "default": "mdi:car-seat-heater"
+            },
+            "seat_third_row_right_heat": {
+                "default": "mdi:car-seat-heater"
+            },
+            "door_front_left_locked": {
+                "default": "mdi:car-door-lock",
+                "state": {
+                    "on": "mdi:car-door-lock-open"
+                }
+            },
+            "door_front_right_locked": {
+                "default": "mdi:car-door-lock",
+                "state": {
+                    "on": "mdi:car-door-lock-open"
+                }
+            },
+            "door_rear_left_locked": {
+                "default": "mdi:car-door-lock",
+                "state": {
+                    "on": "mdi:car-door-lock-open"
+                }
+            },
+            "door_rear_right_locked": {
+                "default": "mdi:car-door-lock",
+                "state": {
+                    "on": "mdi:car-door-lock-open"
+                }
+            },
+            "pet_mode_status": {
+                "default": "mdi:dog-side",
+                "state": {
+                    "off": "mdi:dog-side-off"
+                }
+            },
+            "cabin_ventilation_enabled": {
+                "default": "mdi:fan-auto",
+                "state": {
+                    "off": "mdi:fan-off"
+                }
+            },
+            "vehicle_updates": {
+                "default": "mdi:cloud-check-outline",
+                "state": {
+                    "on": "mdi:cloud-alert-outline"
+                }
+            }
+        },
+        "camera": {
+            "gear_guard_front": {
+                "default": "mdi:cctv"
+            },
+            "gear_guard_rear": {
+                "default": "mdi:cctv"
+            },
+            "gear_guard_left": {
+                "default": "mdi:cctv"
+            },
+            "gear_guard_right": {
+                "default": "mdi:cctv"
+            },
+            "gear_guard_interior": {
+                "default": "mdi:cctv"
+            },
+            "gear_guard_bed": {
+                "default": "mdi:cctv"
+            }
+        },
+        "button": {
+            "precondition_cabin": {
+                "default": "mdi:car-seat-heater"
+            },
+            "wake": {
+                "default": "mdi:weather-night"
+            }
+        },
         "number": {
+            "climate_hold_duration": {
+                "default": "mdi:fan-clock"
+            },
             "charging_schedule_amperage": {
                 "default": "mdi:current-ac"
+            },
+            "charge_limit": {
+                "default": "mdi:battery-charging",
+                "range": {
+                    "50": "mdi:battery-charging-50",
+                    "60": "mdi:battery-charging-60",
+                    "70": "mdi:battery-charging-70",
+                    "80": "mdi:battery-charging-80",
+                    "90": "mdi:battery-charging-90",
+                    "100": "mdi:battery-charging-100"
+                }
+            }
+        },
+        "select": {
+            "seat_front_left_heat": {
+                "default": "mdi:car-seat-heater"
+            },
+            "seat_front_left_vent": {
+                "default": "mdi:car-seat-cooler"
+            },
+            "seat_front_right_heat": {
+                "default": "mdi:car-seat-heater"
+            },
+            "seat_front_right_vent": {
+                "default": "mdi:car-seat-cooler"
+            },
+            "seat_rear_left_heat": {
+                "default": "mdi:car-seat-heater"
+            },
+            "seat_rear_right_heat": {
+                "default": "mdi:car-seat-heater"
+            },
+            "seat_third_row_left_heat": {
+                "default": "mdi:car-seat-heater"
+            },
+            "seat_third_row_right_heat": {
+                "default": "mdi:car-seat-heater"
             }
         },
         "sensor": {
@@ -11,11 +159,361 @@
             },
             "charging_schedule_days": {
                 "default": "mdi:calendar-range"
+            },
+            "next_stop": {
+                "default": "mdi:map-marker-right"
+            },
+            "next_stop_eta": {
+                "default": "mdi:clock-outline"
+            },
+            "next_stop_distance": {
+                "default": "mdi:map-marker-distance"
+            },
+            "next_stop_drive_time": {
+                "default": "mdi:timer-sand"
+            },
+            "destination": {
+                "default": "mdi:flag-checkered"
+            },
+            "destination_eta": {
+                "default": "mdi:clock-end"
+            },
+            "altitude": {
+                "default": "mdi:altimeter"
+            },
+            "battery_thermal_status": {
+                "default": "mdi:battery-alert"
+            },
+            "battery_thermal_runaway_propagation": {
+                "default": "mdi:battery-alert"
+            },
+            "battery_limit": {
+                "default": "mdi:battery-charging",
+                "range": {
+                    "50": "mdi:battery-charging-50",
+                    "60": "mdi:battery-charging-60",
+                    "70": "mdi:battery-charging-70",
+                    "80": "mdi:battery-charging-80",
+                    "90": "mdi:battery-charging-90",
+                    "100": "mdi:battery-charging-100"
+                }
+            },
+            "battery_capacity": {
+                "default": "mdi:battery-check"
+            },
+            "parked_energy_last_24_hours": {
+                "default": "mdi:battery-clock"
+            },
+            "parked_energy_last_8_hours": {
+                "default": "mdi:battery-clock"
+            },
+            "parked_energy_park_session": {
+                "default": "mdi:battery-clock"
+            },
+            "bearing": {
+                "default": "mdi:compass"
+            },
+            "brake_fluid_low": {
+                "default": "mdi:car-brake-fluid-level"
+            },
+            "cabin_preconditioning_type": {
+                "default": "mdi:thermostat"
+            },
+            "charger_derate_status": {
+                "default": "mdi:ev-station"
+            },
+            "distance_to_empty": {
+                "default": "mdi:map-marker-distance"
+            },
+            "drive_mode": {
+                "default": "mdi:car-speed-limiter"
+            },
+            "gear_status": {
+                "default": "mdi:car-shift-pattern"
+            },
+            "trailer_status": {
+                "default": "mdi:truck-trailer"
+            },
+            "gear_guard_video_mode": {
+                "default": "mdi:cctv"
+            },
+            "gear_guard_video_status": {
+                "default": "mdi:cctv"
+            },
+            "gear_guard_video_terms_accepted": {
+                "default": "mdi:cctv"
+            },
+            "gear_guard_streaming_consent": {
+                "default": "mdi:shield-account"
+            },
+            "gear_guard_streaming_daily_limit": {
+                "default": "mdi:timer-sand",
+                "state": {
+                    "hit": "mdi:timer-sand-complete"
+                }
+            },
+            "gear_guard_streaming_limit_reset_time": {
+                "default": "mdi:timer-refresh-outline"
+            },
+            "ota_current_status": {
+                "default": "mdi:package"
+            },
+            "ota_download_progress": {
+                "default": "mdi:progress-download"
+            },
+            "ota_install_duration": {
+                "default": "mdi:wrench-clock"
+            },
+            "ota_install_ready": {
+                "default": "mdi:progress-check"
+            },
+            "ota_install_time": {
+                "default": "mdi:clock"
+            },
+            "ota_status": {
+                "default": "mdi:package"
+            },
+            "pet_mode_temperature_status": {
+                "default": "mdi:dog-side"
+            },
+            "power_state": {
+                "default": "mdi:power"
+            },
+            "range_threshold": {
+                "default": "mdi:map-marker-distance"
+            },
+            "remote_charging_available": {
+                "default": "mdi:battery-charging-wireless-80"
+            },
+            "service_mode": {
+                "default": "mdi:account-wrench"
+            },
+            "tire_pressure_front_left": {
+                "default": "mdi:tire"
+            },
+            "tire_pressure_front_right": {
+                "default": "mdi:tire"
+            },
+            "tire_pressure_rear_left": {
+                "default": "mdi:tire"
+            },
+            "tire_pressure_rear_right": {
+                "default": "mdi:tire"
+            },
+            "tire_pressure_status_front_left": {
+                "default": "mdi:tire"
+            },
+            "tire_pressure_status_front_right": {
+                "default": "mdi:tire"
+            },
+            "tire_pressure_status_rear_left": {
+                "default": "mdi:tire"
+            },
+            "tire_pressure_status_rear_right": {
+                "default": "mdi:tire"
+            },
+            "vehicle_mileage": {
+                "default": "mdi:counter"
+            },
+            "window_front_left_calibrated": {
+                "default": "mdi:window-closed"
+            },
+            "window_front_right_calibrated": {
+                "default": "mdi:window-closed"
+            },
+            "window_rear_left_calibrated": {
+                "default": "mdi:window-closed"
+            },
+            "window_rear_right_calibrated": {
+                "default": "mdi:window-closed"
+            },
+            "windows_next_action": {
+                "default": "mdi:window-closed"
+            },
+            "twelve_volt_battery_health": {
+                "default": "mdi:car-battery"
+            },
+            "limited_acceleration_cold": {
+                "default": "mdi:snowflake-thermometer"
+            },
+            "limited_regen_braking_cold": {
+                "default": "mdi:snowflake-thermometer"
+            },
+            "bluetooth_front_fascia_hardware_failure_status": {
+                "default": "mdi:bluetooth"
+            },
+            "bluetooth_rear_fascia_hardware_failure_status": {
+                "default": "mdi:bluetooth"
+            },
+            "bluetooth_instrument_controls_hardware_failure_status": {
+                "default": "mdi:bluetooth"
+            },
+            "bluetooth_right_front_door_hardware_failure_status": {
+                "default": "mdi:bluetooth"
+            },
+            "bluetooth_left_front_door_hardware_failure_status": {
+                "default": "mdi:bluetooth"
+            },
+            "bluetooth_overhead_console_hardware_failure_status": {
+                "default": "mdi:bluetooth"
+            },
+            "ota_install_type": {
+                "default": "mdi:package"
+            },
+            "liftgate_next_action": {
+                "default": "mdi:gesture-tap-button"
+            },
+            "charging_status": {
+                "default": "mdi:ev-plug-type1"
+            },
+            "drivers": {
+                "default": "mdi:account-multiple"
+            },
+            "keys": {
+                "default": "mdi:car-key"
+            },
+            "frunk_next_action": {
+                "default": "mdi:gesture-tap-button"
+            },
+            "charge_port_door_next_action": {
+                "default": "mdi:gesture-tap-button"
+            },
+            "gear_tunnel_left_next_action": {
+                "default": "mdi:gesture-tap-button"
+            },
+            "gear_tunnel_right_next_action": {
+                "default": "mdi:gesture-tap-button"
+            },
+            "tailgate_next_action": {
+                "default": "mdi:gesture-tap-button"
+            },
+            "rear_hitch_status": {
+                "default": "mdi:truck-trailer",
+                "state": {
+                    "not_present": "mdi:truck-outline"
+                }
+            },
+            "cold_range_notification": {
+                "default": "mdi:snowflake-thermometer",
+                "state": {
+                    "normal_range": "mdi:thermometer"
+                }
+            },
+            "charger_state": {
+                "default": "mdi:ev-station",
+                "state": {
+                    "charging_active": "mdi:battery-charging",
+                    "charging_complete": "mdi:battery-check",
+                    "charging_connecting": "mdi:battery-sync",
+                    "waiting_on_charger": "mdi:battery-sync",
+                    "charging_scheduled": "mdi:battery-clock",
+                    "smart_charging_paused": "mdi:battery-clock",
+                    "smart_charging_active": "mdi:battery-charging"
+                }
+            },
+            "charging_time_estimation_validity": {
+                "default": "mdi:clock-alert-outline",
+                "state": {
+                    "valid": "mdi:clock-check-outline"
+                }
+            },
+            "no_updates_since": {
+                "default": "mdi:clock-alert-outline"
+            },
+            "charging_fault": {
+                "default": "mdi:power-plug-off-outline",
+                "state": {
+                    "none": "mdi:power-plug-outline"
+                }
+            },
+            "window_rear_calibrated": {
+                "default": "mdi:window-closed"
+            },
+            "wifi_signal_strength": {
+                "default": "mdi:wifi"
+            },
+            "wifi_antenna_bars": {
+                "default": "mdi:wifi-strength-4",
+                "state": {
+                    "level_0": "mdi:wifi-strength-outline",
+                    "level_1": "mdi:wifi-strength-1",
+                    "level_2": "mdi:wifi-strength-2",
+                    "level_3": "mdi:wifi-strength-3"
+                }
+            },
+            "wifi_frequency": {
+                "default": "mdi:wifi"
+            },
+            "wifi_link_speed": {
+                "default": "mdi:speedometer"
+            },
+            "wifi_secure_status": {
+                "default": "mdi:wifi-lock",
+                "state": {
+                    "open": "mdi:wifi-lock-open",
+                    "enhanced_open": "mdi:wifi-lock-open"
+                }
+            },
+            "wifi_wpa_status": {
+                "default": "mdi:wifi-off",
+                "state": {
+                    "connected": "mdi:wifi-check",
+                    "scanning": "mdi:wifi-sync",
+                    "connecting": "mdi:wifi-sync"
+                }
+            },
+            "wifi_ssid": {
+                "default": "mdi:wifi-settings"
+            },
+            "cellular_antenna_bars": {
+                "default": "mdi:signal-cellular-3",
+                "state": {
+                    "level_0": "mdi:signal-cellular-outline",
+                    "level_1": "mdi:signal-cellular-1",
+                    "level_2": "mdi:signal-cellular-2"
+                }
+            },
+            "cellular_carrier": {
+                "default": "mdi:sim"
+            },
+            "cellular_mode": {
+                "default": "mdi:signal"
+            },
+            "cellular_signal_strength": {
+                "default": "mdi:signal"
+            },
+            "saved_location": {
+                "default": "mdi:map-marker",
+                "state": {
+                    "home": "mdi:home-map-marker",
+                    "work": "mdi:office-building-marker"
+                }
             }
         },
         "switch": {
             "charging_schedule_enabled": {
                 "default": "mdi:calendar-clock"
+            },
+            "departure_schedule": {
+                "default": "mdi:car-clock"
+            },
+            "alarm": {
+                "default": "mdi:alarm-light"
+            },
+            "charging_enabled": {
+                "default": "mdi:lightning-bolt"
+            },
+            "climate_hold": {
+                "default": "mdi:thermometer-auto"
+            },
+            "gear_guard_video": {
+                "default": "mdi:cctv"
+            },
+            "pet_mode": {
+                "default": "mdi:dog-side"
+            },
+            "steering_wheel_heat": {
+                "default": "mdi:steering"
             }
         },
         "time": {
@@ -25,6 +523,29 @@
             "charging_schedule_end": {
                 "default": "mdi:clock-end"
             }
+        }
+    },
+    "services": {
+        "create_departure_schedule": {
+            "service": "mdi:calendar-plus"
+        },
+        "update_departure_schedule": {
+            "service": "mdi:calendar-edit"
+        },
+        "delete_departure_schedule": {
+            "service": "mdi:calendar-remove"
+        },
+        "precondition_cabin": {
+            "service": "mdi:car-seat-heater"
+        },
+        "send_location": {
+            "service": "mdi:map-marker-path"
+        },
+        "send_trip": {
+            "service": "mdi:map-marker-multiple"
+        },
+        "end_trip": {
+            "service": "mdi:map-marker-off"
         }
     }
 }
