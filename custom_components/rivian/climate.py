@@ -7,8 +7,9 @@ from typing import Any, Final
 
 from rivian import VehicleCommand
 
+from homeassistant.const import PRECISION_WHOLE
+
 from homeassistant.components.climate import (
-    PRECISION_WHOLE,
     ClimateEntity,
     ClimateEntityDescription,
     ClimateEntityFeature,
